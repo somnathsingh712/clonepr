@@ -14,7 +14,7 @@ app.get("/", (req, res) => {
 
 app.get("/health", (req, res) => {
     console.log("Health check hit");
-    res.json({ status: "Express health is good..." });
+    res.json({ status: "Express health is good and is working fine..." });
 });
 
 app.get("/hello", (req, res) => {
